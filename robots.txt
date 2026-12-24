@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jaimelafriquelibre-dotcom.github.io/Rest-Chez-Rachelle/sitemap.xml
